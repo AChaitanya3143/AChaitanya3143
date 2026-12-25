@@ -8,7 +8,7 @@ I'm a developer who loves building beautiful, functional web experiences. Curren
 
 - 🌱 I'm currently learning **Advanced CSS animations** and **TypeScript**
 - 💻 All of my projects are open source and available on GitHub
-- 📫 How to reach me: chaitanya.patil@example.com
+- 📫 How to reach me: chaitanya.ac3143@gmail.com
 - 🎯 Goal for this year: Contribute to 5 open-source projects
 
 ## 🛠️ Technologies & Tools
@@ -58,9 +58,9 @@ Git
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-AChaitanya3143-181717?style=for-the-badge&logo=github)](https://github.com/AChaitanya3143)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chaitanya%20Patil-0077b5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/chaityanapatil)
-[![Email](https://img.shields.io/badge/Email-chaitanya.patil@example.com-D14836?style=for-the-badge&logo=gmail)](mailto:chaitanya.ac3143@example.com)
-[![Twitter](https://img.shields.io/badge/Twitter-@yourhandle-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/yourhandle)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Chaitanya%20Patil-0077b5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/chaitanyapatil3143)
+[![Email](https://img.shields.io/badge/Email-chaitanya.ac3143@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:chaitanya.ac3143@gmail.com)
+[![Twitter](https://img.shields.io/badge/Twitter-@chaitanya3143-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/chaitanya3143)
 
 ## 🎯 Currently Focused On
 
