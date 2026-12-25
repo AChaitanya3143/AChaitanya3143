@@ -59,7 +59,7 @@ Git
 
 [![GitHub](https://img.shields.io/badge/GitHub-AChaitanya3143-181717?style=for-the-badge&logo=github)](https://github.com/AChaitanya3143)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Chaitanya%20Patil-0077b5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/chaityanapatil)
-[![Email](https://img.shields.io/badge/Email-chaitanya.patil@example.com-D14836?style=for-the-badge&logo=gmail)](mailto:chaitanya.patil@example.com)
+[![Email](https://img.shields.io/badge/Email-chaitanya.patil@example.com-D14836?style=for-the-badge&logo=gmail)](mailto:chaitanya.ac3143@example.com)
 [![Twitter](https://img.shields.io/badge/Twitter-@yourhandle-1DA1F2?style=for-the-badge&logo=twitter)](https://twitter.com/yourhandle)
 
 ## 🎯 Currently Focused On
