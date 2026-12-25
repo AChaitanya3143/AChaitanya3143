@@ -9,6 +9,7 @@ I'm a developer who loves building beautiful, functional web experiences. Curren
 - 🌱 I'm currently learning **Advanced CSS animations** and **TypeScript**
 - 💻 All of my projects are open source and available on GitHub
 - 📫 How to reach me: chaitanya.ac3143@gmail.com
+- 💼 My Website/Portfolio: https://chaitanyapatil.netlify.app/
 - 🎯 Goal for this year: Contribute to 5 open-source projects
 
 ## 🛠️ Technologies & Tools
